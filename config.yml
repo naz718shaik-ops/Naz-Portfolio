@@ -1,0 +1,75 @@
+backend:
+  name: github
+  repo: naz718shaik-ops/Naz-Portfolio
+  branch: main
+
+media_folder: "images"
+public_folder: "/images"
+
+collections:
+  - name: site
+    label: My website
+    files:
+      - name: content
+        label: All content
+        file: content.json
+        format: json
+        fields:
+          - label: About
+            name: about
+            widget: list
+            hint: One item per paragraph.
+            field: {label: Paragraph, name: paragraph, widget: text}
+          - label: Work
+            name: work
+            widget: list
+            summary: "{{fields.title}}"
+            hint: New entries go at the bottom. Drag to reorder. Use a new line in the description for a new paragraph.
+            fields:
+              - {label: Title, name: title, widget: string}
+              - {label: Type of work, name: cat, widget: select, options: [Writing, Public Speaking, Research and Media, Leadership]}
+              - {label: Organisation and dates, name: meta, widget: string, required: false}
+              - {label: What you did, name: desc, widget: text, required: false}
+              - {label: Photos, name: imgs, widget: list, required: false, field: {label: Photo, name: photo, widget: image, required: false}}
+          - label: Projects
+            name: projects
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - {label: Title, name: title, widget: string}
+              - {label: "Category (optional, e.g. writing, audio, art, film)", name: cat, widget: string, required: false}
+              - {label: Description, name: desc, widget: text, required: false}
+              - {label: "Link (https://...)", name: link, widget: string, required: false}
+              - {label: Photos, name: imgs, widget: list, required: false, field: {label: Photo, name: photo, widget: image, required: false}}
+          - label: Skills
+            name: skills
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - {label: Group, name: title, widget: string}
+              - {label: Skills, name: items, widget: list, field: {label: Skill, name: skill, widget: string}}
+          - label: Interests
+            name: interests
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - {label: Title, name: title, widget: string}
+              - {label: The line that goes with it, name: desc, widget: text, required: false}
+              - {label: Photos, name: imgs, widget: list, required: false, field: {label: Photo, name: photo, widget: image, required: false}}
+          - label: Credentials
+            name: creds
+            widget: list
+            summary: "{{fields.group}}: {{fields.title}}"
+            fields:
+              - {label: Section, name: group, widget: select, options: [Education, Coursera, Certificates and awards]}
+              - {label: Title, name: title, widget: string}
+              - {label: Details, name: desc, widget: text, required: false}
+              - {label: "Link (https://...)", name: link, widget: string, required: false}
+              - {label: Certificate (image or PDF), name: img, widget: file, required: false}
+          - label: My services
+            name: services
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - {label: Service, name: title, widget: string}
+              - {label: Description, name: desc, widget: text, required: false}
