@@ -408,9 +408,11 @@
     {
       "cat": "",
       "title": "Film making workshop",
-      "desc": "",
+      "desc": "Started liking making films through this COIL workshop by MILHS x Deakin\nThere's more to come.",
       "link": "",
-      "imgs": []
+      "imgs": [
+        "/images/deakin.jpeg"
+      ]
     }
   ],
   "services": [
