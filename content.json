@@ -1,50 +1,79 @@
 {
-  "site": {
-    "email": "naz718shaik@gmail.com",
-    "linkedin": "https://www.linkedin.com/in/naziyashaik67",
-    "substack": "https://substack.com/@naz718",
-    "footer": "© 2026 Naziya Shaik. Bengaluru."
-  },
-  "home": {
-    "eyebrow": "Communications · Content · Events",
-    "headline_start": "I turn",
-    "words": [
-      "chaotic backstages",
-      "blank pages",
-      "rough drafts",
-      "tight schedules"
-    ],
-    "headline_end": "into polished experiences.",
-    "lede": "English undergraduate in Bengaluru. I moderate panels, write for LinkedIn and run the stage, so the show starts on time and the message lands.",
-    "marquee": [
-      "Panel moderation",
-      "LinkedIn content",
-      "Event production",
-      "Public speaking",
-      "Podcasting",
-      "Hospitality",
-      "Research",
-      "Copywriting"
-    ],
-    "stats": [
-      {
-        "value": "700+",
-        "label": "guests at alèy Litfest 2026"
-      },
-      {
-        "value": "28",
-        "label": "volunteers led"
-      },
-      {
-        "value": "24",
-        "label": "speakers moderated"
-      },
-      {
-        "value": "5",
-        "label": "fluent languages"
-      }
-    ]
-  },
+  "skills": [
+    {
+      "title": "Communication",
+      "items": [
+        "Panel moderation",
+        "Live Q&A",
+        "Public speaking",
+        "Debate",
+        "Cross-cultural communication",
+        "Voice acting",
+        "Sign language"
+      ]
+    },
+    {
+      "title": "Content",
+      "items": [
+        "Copywriting",
+        "Editing",
+        "LinkedIn strategy",
+        "Content calendars",
+        "Podcast planning",
+        "Research briefs"
+      ]
+    },
+    {
+      "title": "Events & leadership",
+      "items": [
+        "Run-of-show planning",
+        "Volunteer team leadership",
+        "VIP and guest relations",
+        "Hospitality",
+        "Registration desk",
+        "Stakeholder coordination"
+      ]
+    },
+    {
+      "title": "Creative",
+      "items": [
+        "Photography",
+        "Art and design",
+        "Brand voice"
+      ]
+    },
+    {
+      "title": "Analysis",
+      "items": [
+        "Literary theory",
+        "Criticism",
+        "Cultural analysis",
+        "Research and writing"
+      ]
+    },
+    {
+      "title": "Tools",
+      "items": [
+        "Canva",
+        "Claude",
+        "LinkedIn Analytics",
+        "Google Workspace"
+      ]
+    },
+    {
+      "title": "Languages",
+      "items": [
+        "English",
+        "Hindi",
+        "Urdu",
+        "Telugu",
+        "Kannada",
+        "Spanish (B2)",
+        "Korean (B1)",
+        "Sanskrit (academic)"
+      ]
+    }
+  ],
   "pages": {
     "about": {
       "title": "About",
@@ -71,6 +100,130 @@
       "lede": "Questions, collaborations or just a hello."
     }
   },
+  "creds": [
+    {
+      "img": "/4d69ecc27fc1.jpg",
+      "group": "Certificates and awards",
+      "title": "alèy 2026 Head",
+      "desc": "",
+      "link": ""
+    },
+    {
+      "img": "/cbf8ccbef20f.jpg",
+      "group": "Certificates and awards",
+      "title": "Re-thinking Vulnerabilities: Volunteer and Moderator",
+      "desc": "",
+      "link": ""
+    },
+    {
+      "img": "/a204454c541b.jpg",
+      "group": "Certificates and awards",
+      "title": "Open House",
+      "desc": "",
+      "link": ""
+    },
+    {
+      "img": "/79ad24433f6c.jpg",
+      "group": "Certificates and awards",
+      "title": "alèy 2025 Volunteer",
+      "desc": "",
+      "link": ""
+    },
+    {
+      "group": "Coursera",
+      "title": "Canva Design Fundamentals",
+      "desc": "",
+      "link": "",
+      "img": "/77d17505fbe2.jpg"
+    },
+    {
+      "img": "/46de8b11f7d7.jpg",
+      "group": "Coursera",
+      "title": "Professional Skills: Communicating to Build Relationships",
+      "desc": "",
+      "link": ""
+    },
+    {
+      "group": "Coursera",
+      "title": "Managing ADHD, Autism, Learning Disabilities, and Concussion in School",
+      "desc": "Education shouldn’t be limited to the societal standards.",
+      "link": "",
+      "img": "/be5675392b33.jpg"
+    },
+    {
+      "img": "/a912061d1858.jpg",
+      "group": "Coursera",
+      "title": "Envisioning Educational Transformation",
+      "desc": "",
+      "link": ""
+    },
+    {
+      "img": "/15e27ed8bd3e.jpg",
+      "group": "Coursera",
+      "title": "Motivating Today’s Learners: What Parents and Teachers Need To Know",
+      "desc": "This course provided me with an insightful perspective on the Gen Z pedagogy.",
+      "link": ""
+    },
+    {
+      "group": "Education",
+      "title": "B.A. English",
+      "desc": "Manipal Academy of Higher Education, Bengaluru. Expected 2028.",
+      "link": "",
+      "img": ""
+    },
+    {
+      "group": "Education",
+      "title": "CBSE Class 12",
+      "desc": "Sri Chaitanya School. Completed 2025.",
+      "link": "",
+      "img": ""
+    }
+  ],
+  "site": {
+    "email": "naz718shaik@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/naziyashaik67",
+    "substack": "https://substack.com/@naz718",
+    "footer": "© 2026 Naziya Shaik. Bengaluru."
+  },
+  "interests": [
+    {
+      "title": "Sports",
+      "desc": "Basketball, throwball and volleyball. If I’m not answering, I’m mid fast-break or contesting a foul.",
+      "imgs": [
+        "/images/basketball.jpeg"
+      ]
+    },
+    {
+      "title": "Pottery",
+      "desc": "Centering clay and, with luck, myself. Hands are busy; the phone is not.",
+      "imgs": []
+    },
+    {
+      "title": "Horse riding",
+      "desc": "Negotiating with a 500 kg partner who has opinions. Excellent stakeholder management practice while constantly being judged.",
+      "imgs": []
+    },
+    {
+      "title": "Baking",
+      "desc": "If the call went unanswered, the oven timer won.",
+      "imgs": []
+    },
+    {
+      "title": "Art",
+      "desc": "Sketchbook open, phone face down. Back in my element.",
+      "imgs": []
+    },
+    {
+      "title": "Working out",
+      "desc": "Lifting heavy things up and putting them down again, on purpose. I give off the ambience of an excited seal.",
+      "imgs": []
+    },
+    {
+      "title": "Aviation geek",
+      "desc": "Naming aircraft types, tracking flights, and silently freaking out over the insider news.",
+      "imgs": []
+    }
+  ],
   "about": [
     "I’m a second-year B.A. English student at Manipal Academy of Higher Education (MAHE), Bengaluru, graduating in 2028. I’m drawn to people and culture: how organizations talk, how teams feel, and how a room behaves when the plan changes.",
     "I read literary theory and criticism for pleasure, and I’m planning a paper on Gen Z meme culture. I speak five languages fluently, and I host and write a podcast. I’m currently learning sign language, and I freak out over anything exciting."
@@ -260,197 +413,6 @@
       "imgs": []
     }
   ],
-  "skills": [
-    {
-      "title": "Communication",
-      "items": [
-        "Panel moderation",
-        "Live Q&A",
-        "Public speaking",
-        "Debate",
-        "Cross-cultural communication",
-        "Voice acting",
-        "Sign language"
-      ]
-    },
-    {
-      "title": "Content",
-      "items": [
-        "Copywriting",
-        "Editing",
-        "LinkedIn strategy",
-        "Content calendars",
-        "Podcast planning",
-        "Research briefs"
-      ]
-    },
-    {
-      "title": "Events & leadership",
-      "items": [
-        "Run-of-show planning",
-        "Volunteer team leadership",
-        "VIP and guest relations",
-        "Hospitality",
-        "Registration desk",
-        "Stakeholder coordination"
-      ]
-    },
-    {
-      "title": "Creative",
-      "items": [
-        "Photography",
-        "Art and design",
-        "Brand voice"
-      ]
-    },
-    {
-      "title": "Analysis",
-      "items": [
-        "Literary theory",
-        "Criticism",
-        "Cultural analysis",
-        "Research and writing"
-      ]
-    },
-    {
-      "title": "Tools",
-      "items": [
-        "Canva",
-        "Claude",
-        "LinkedIn Analytics",
-        "Google Workspace"
-      ]
-    },
-    {
-      "title": "Languages",
-      "items": [
-        "English",
-        "Hindi",
-        "Urdu",
-        "Telugu",
-        "Kannada",
-        "Spanish (B2)",
-        "Korean (B1)",
-        "Sanskrit (academic)"
-      ]
-    }
-  ],
-  "interests": [
-    {
-      "title": "Sports",
-      "desc": "Basketball, throwball and volleyball. If I’m not answering, I’m mid fast-break or contesting a foul.",
-      "imgs": []
-    },
-    {
-      "title": "Pottery",
-      "desc": "Centering clay and, with luck, myself. Hands are busy; the phone is not.",
-      "imgs": []
-    },
-    {
-      "title": "Horse riding",
-      "desc": "Negotiating with a 500 kg partner who has opinions. Excellent stakeholder management practice while constantly being judged.",
-      "imgs": []
-    },
-    {
-      "title": "Baking",
-      "desc": "If the call went unanswered, the oven timer won.",
-      "imgs": []
-    },
-    {
-      "title": "Art",
-      "desc": "Sketchbook open, phone face down. Back in my element.",
-      "imgs": []
-    },
-    {
-      "title": "Working out",
-      "desc": "Lifting heavy things up and putting them down again, on purpose. I give off the ambience of an excited seal.",
-      "imgs": []
-    },
-    {
-      "title": "Aviation geek",
-      "desc": "Naming aircraft types, tracking flights, and silently freaking out over the insider news.",
-      "imgs": []
-    }
-  ],
-  "creds": [
-    {
-      "img": "/4d69ecc27fc1.jpg",
-      "group": "Certificates and awards",
-      "title": "alèy 2026 Head",
-      "desc": "",
-      "link": ""
-    },
-    {
-      "img": "/cbf8ccbef20f.jpg",
-      "group": "Certificates and awards",
-      "title": "Re-thinking Vulnerabilities: Volunteer and Moderator",
-      "desc": "",
-      "link": ""
-    },
-    {
-      "img": "/a204454c541b.jpg",
-      "group": "Certificates and awards",
-      "title": "Open House",
-      "desc": "",
-      "link": ""
-    },
-    {
-      "img": "/79ad24433f6c.jpg",
-      "group": "Certificates and awards",
-      "title": "alèy 2025 Volunteer",
-      "desc": "",
-      "link": ""
-    },
-    {
-      "group": "Coursera",
-      "title": "Canva Design Fundamentals",
-      "desc": "",
-      "link": "",
-      "img": "/77d17505fbe2.jpg"
-    },
-    {
-      "img": "/46de8b11f7d7.jpg",
-      "group": "Coursera",
-      "title": "Professional Skills: Communicating to Build Relationships",
-      "desc": "",
-      "link": ""
-    },
-    {
-      "group": "Coursera",
-      "title": "Managing ADHD, Autism, Learning Disabilities, and Concussion in School",
-      "desc": "Education shouldn’t be limited to the societal standards.",
-      "link": "",
-      "img": "/be5675392b33.jpg"
-    },
-    {
-      "img": "/a912061d1858.jpg",
-      "group": "Coursera",
-      "title": "Envisioning Educational Transformation",
-      "desc": "",
-      "link": ""
-    },
-    {
-      "img": "/15e27ed8bd3e.jpg",
-      "group": "Coursera",
-      "title": "Motivating Today’s Learners: What Parents and Teachers Need To Know",
-      "desc": "This course provided me with an insightful perspective on the Gen Z pedagogy.",
-      "link": ""
-    },
-    {
-      "group": "Education",
-      "title": "B.A. English",
-      "desc": "Manipal Academy of Higher Education, Bengaluru. Expected 2028.",
-      "link": "",
-      "img": ""
-    },
-    {
-      "group": "Education",
-      "title": "CBSE Class 12",
-      "desc": "Sri Chaitanya School. Completed 2025.",
-      "link": "",
-      "img": ""
-    }
-  ],
   "services": [
     {
       "title": "Voice Acting",
@@ -476,5 +438,45 @@
       "title": "Copywriting",
       "desc": ""
     }
-  ]
+  ],
+  "home": {
+    "eyebrow": "Communications · Content · Events",
+    "headline_start": "I turn",
+    "words": [
+      "chaotic backstages",
+      "blank pages",
+      "rough drafts",
+      "tight schedules"
+    ],
+    "headline_end": "into polished experiences.",
+    "lede": "English undergraduate in Bengaluru. I moderate panels, write for LinkedIn and run the stage, so the show starts on time and the message lands.",
+    "marquee": [
+      "Panel moderation",
+      "LinkedIn content",
+      "Event production",
+      "Public speaking",
+      "Podcasting",
+      "Hospitality",
+      "Research",
+      "Copywriting"
+    ],
+    "stats": [
+      {
+        "value": "700+",
+        "label": "guests at alèy Litfest 2026"
+      },
+      {
+        "value": "28",
+        "label": "volunteers led"
+      },
+      {
+        "value": "24",
+        "label": "speakers moderated"
+      },
+      {
+        "value": "5",
+        "label": "fluent languages"
+      }
+    ]
+  }
 }
