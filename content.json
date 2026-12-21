@@ -1,7 +1,79 @@
 {
+  "site": {
+    "email": "naz718shaik@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/naziyashaik67",
+    "substack": "https://substack.com/@naz718",
+    "footer": "© 2026 Naziya Shaik. Bengaluru."
+  },
+  "home": {
+    "eyebrow": "Communications · Content · Events",
+    "headline_start": "I turn",
+    "words": [
+      "chaotic backstages",
+      "blank pages",
+      "rough drafts",
+      "tight schedules"
+    ],
+    "headline_end": "into polished experiences.",
+    "lede": "English undergraduate in Bengaluru. I moderate panels, write for LinkedIn and run the stage, so the show starts on time and the message lands.",
+    "marquee": [
+      "Panel moderation",
+      "LinkedIn content",
+      "Event production",
+      "Public speaking",
+      "Podcasting",
+      "Hospitality",
+      "Research",
+      "Copywriting"
+    ],
+    "stats": [
+      {
+        "value": "700+",
+        "label": "guests at alèy Litfest 2026"
+      },
+      {
+        "value": "28",
+        "label": "volunteers led"
+      },
+      {
+        "value": "24",
+        "label": "speakers moderated"
+      },
+      {
+        "value": "5",
+        "label": "fluent languages"
+      }
+    ]
+  },
+  "pages": {
+    "about": {
+      "title": "About",
+      "lede": "Who I am, what I do, and where to find me when I’m not working."
+    },
+    "work": {
+      "title": "Work",
+      "lede": "Writing, public speaking, research and media, and leadership."
+    },
+    "projects": {
+      "title": "Projects",
+      "lede": "Things I’ve made and am still making."
+    },
+    "credentials": {
+      "title": "Credentials",
+      "lede": "Education, courses and certificates."
+    },
+    "services": {
+      "title": "My services",
+      "lede": "How I can help."
+    },
+    "contact": {
+      "title": "Let’s talk",
+      "lede": "Questions, collaborations or just a hello."
+    }
+  },
   "about": [
     "I’m a second-year B.A. English student at Manipal Academy of Higher Education (MAHE), Bengaluru, graduating in 2028. I’m drawn to people and culture: how organizations talk, how teams feel, and how a room behaves when the plan changes.",
-    "I read literary theory and criticism for pleasure, and I’m planning a paper on Gen Z meme culture. I speak five languages fluently, and I host and write a podcast. I’m currently learning sign language, and I freak out over anything exciting. Always up for a debate and a heated game."
+    "I read literary theory and criticism for pleasure, and I’m planning a paper on Gen Z meme culture. I speak five languages fluently, and I host and write a podcast. I’m currently learning sign language, and I freak out over anything exciting."
   ],
   "work": [
     {
@@ -13,7 +85,8 @@
         "/beb9f6ad40f9.jpg",
         "/2490d671798a.jpg"
       ],
-      "cat": "Writing"
+      "cat": "Writing",
+      "featured": false
     },
     {
       "title": "Founding Member, International Collaborations",
@@ -23,7 +96,8 @@
         "/9d4a39e689a9.jpg",
         "/409b9863cfc2.jpg"
       ],
-      "cat": "Leadership"
+      "cat": "Leadership",
+      "featured": false
     },
     {
       "title": "Stage & Venue Management Head, alèy Litfest",
@@ -33,7 +107,8 @@
         "/64375960ef02.jpg",
         "/4db3840ecea9.jpg"
       ],
-      "cat": "Leadership"
+      "cat": "Leadership",
+      "featured": true
     },
     {
       "cat": "Research and Media",
@@ -42,7 +117,8 @@
       "desc": "Handled marketing and managed the MILHS stall at Book Brahma Litfest 2026.\nMade it to the featured post on day 1 on the social handles of the institute and fest page.",
       "imgs": [
         "/8893aec2c122.jpg"
-      ]
+      ],
+      "featured": true
     },
     {
       "title": "Emcee",
@@ -51,7 +127,8 @@
       "imgs": [
         "/41df18b2660b.jpg"
       ],
-      "cat": "Public Speaking"
+      "cat": "Public Speaking",
+      "featured": false
     },
     {
       "title": "Conference Moderator, Re-thinking Vulnerabilities",
@@ -61,7 +138,8 @@
         "/d6c4c5521f41.jpg",
         "/e0a6dcc27b1e.jpg"
       ],
-      "cat": "Public Speaking"
+      "cat": "Public Speaking",
+      "featured": true
     },
     {
       "title": "Volunteer, MAHE Open House and Mini Open House",
@@ -72,7 +150,8 @@
         "/41f7b67525e8.jpg",
         "/8f8cfb6bdd9a.jpg"
       ],
-      "cat": "Leadership"
+      "cat": "Leadership",
+      "featured": false
     },
     {
       "title": "Indian Press Corps",
@@ -81,7 +160,8 @@
       "imgs": [
         "/ca9b42c3dc9e.jpg"
       ],
-      "cat": "Research and Media"
+      "cat": "Research and Media",
+      "featured": false
     },
     {
       "title": "Research Co-Head, Debate and Public Speaking Club",
@@ -91,7 +171,8 @@
         "/888dbd5802f9.jpg",
         "/81666000d087.jpg"
       ],
-      "cat": "Research and Media"
+      "cat": "Research and Media",
+      "featured": false
     },
     {
       "title": "Social Media Head, LitLounge",
@@ -100,7 +181,8 @@
       "imgs": [
         "/09f18c5be651.jpg"
       ],
-      "cat": "Research and Media"
+      "cat": "Research and Media",
+      "featured": false
     },
     {
       "title": "Class Representative, first year",
@@ -109,7 +191,8 @@
       "imgs": [
         "/36a24ef9ea52.jpg"
       ],
-      "cat": "Leadership"
+      "cat": "Leadership",
+      "featured": false
     },
     {
       "title": "Emcee",
@@ -118,7 +201,8 @@
       "imgs": [
         "/d909373e7523.jpg"
       ],
-      "cat": "Public Speaking"
+      "cat": "Public Speaking",
+      "featured": false
     },
     {
       "title": "Content Writer and Stage & Venue Volunteer, alèy Litfest 2025",
@@ -128,7 +212,8 @@
         "/0d1a9a471f16.jpg",
         "/aaa60f478de2.jpg"
       ],
-      "cat": "Writing"
+      "cat": "Writing",
+      "featured": false
     }
   ],
   "projects": [
@@ -173,6 +258,81 @@
       "desc": "",
       "link": "",
       "imgs": []
+    }
+  ],
+  "skills": [
+    {
+      "title": "Communication",
+      "items": [
+        "Panel moderation",
+        "Live Q&A",
+        "Public speaking",
+        "Debate",
+        "Cross-cultural communication",
+        "Voice acting",
+        "Sign language"
+      ]
+    },
+    {
+      "title": "Content",
+      "items": [
+        "Copywriting",
+        "Editing",
+        "LinkedIn strategy",
+        "Content calendars",
+        "Podcast planning",
+        "Research briefs"
+      ]
+    },
+    {
+      "title": "Events & leadership",
+      "items": [
+        "Run-of-show planning",
+        "Volunteer team leadership",
+        "VIP and guest relations",
+        "Hospitality",
+        "Registration desk",
+        "Stakeholder coordination"
+      ]
+    },
+    {
+      "title": "Creative",
+      "items": [
+        "Photography",
+        "Art and design",
+        "Brand voice"
+      ]
+    },
+    {
+      "title": "Analysis",
+      "items": [
+        "Literary theory",
+        "Criticism",
+        "Cultural analysis",
+        "Research and writing"
+      ]
+    },
+    {
+      "title": "Tools",
+      "items": [
+        "Canva",
+        "Claude",
+        "LinkedIn Analytics",
+        "Google Workspace"
+      ]
+    },
+    {
+      "title": "Languages",
+      "items": [
+        "English",
+        "Hindi",
+        "Urdu",
+        "Telugu",
+        "Kannada",
+        "Spanish (B2)",
+        "Korean (B1)",
+        "Sanskrit (academic)"
+      ]
     }
   ],
   "interests": [
@@ -315,81 +475,6 @@
     {
       "title": "Copywriting",
       "desc": ""
-    }
-  ],
-  "skills": [
-    {
-      "title": "Communication",
-      "items": [
-        "Panel moderation",
-        "Live Q&A",
-        "Public speaking",
-        "Debate",
-        "Cross-cultural communication",
-        "Voice acting",
-        "Sign language"
-      ]
-    },
-    {
-      "title": "Content",
-      "items": [
-        "Copywriting",
-        "Editing",
-        "LinkedIn strategy",
-        "Content calendars",
-        "Podcast planning",
-        "Research briefs"
-      ]
-    },
-    {
-      "title": "Events & leadership",
-      "items": [
-        "Run-of-show planning",
-        "Volunteer team leadership",
-        "VIP and guest relations",
-        "Hospitality",
-        "Registration desk",
-        "Stakeholder coordination"
-      ]
-    },
-    {
-      "title": "Creative",
-      "items": [
-        "Photography",
-        "Art and design",
-        "Brand voice"
-      ]
-    },
-    {
-      "title": "Analysis",
-      "items": [
-        "Literary theory",
-        "Criticism",
-        "Cultural analysis",
-        "Research and writing"
-      ]
-    },
-    {
-      "title": "Tools",
-      "items": [
-        "Canva",
-        "Claude",
-        "LinkedIn Analytics",
-        "Google Workspace"
-      ]
-    },
-    {
-      "title": "Languages",
-      "items": [
-        "English",
-        "Hindi",
-        "Urdu",
-        "Telugu",
-        "Kannada",
-        "Spanish (B2)",
-        "Korean (B1)",
-        "Sanskrit (academic)"
-      ]
     }
   ]
 }

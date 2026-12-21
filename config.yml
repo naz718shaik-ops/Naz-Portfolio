@@ -3,6 +3,8 @@ backend:
   repo: naz718shaik-ops/Naz-Portfolio
   branch: main
 
+site_url: https://nazshaik.netlify.app
+display_url: https://nazshaik.netlify.app
 media_folder: "images"
 public_folder: "/images"
 
@@ -15,7 +17,45 @@ collections:
         file: content.json
         format: json
         fields:
-          - label: About
+          - label: Contact and footer
+            name: site
+            widget: object
+            fields:
+              - {label: Email, name: email, widget: string}
+              - {label: LinkedIn link, name: linkedin, widget: string, required: false}
+              - {label: Substack link, name: substack, widget: string, required: false}
+              - {label: Footer text, name: footer, widget: string, required: false}
+          - label: Home page
+            name: home
+            widget: object
+            fields:
+              - {label: Small line above the headline, name: eyebrow, widget: string, required: false}
+              - {label: Collage photos on the home page (up to 3, leave empty to choose automatically), name: hero_images, widget: list, required: false, field: {label: Photo, name: photo, widget: image, required: false}}
+              - {label: Headline start, name: headline_start, widget: string}
+              - {label: Swapping words, name: words, widget: list, field: {label: Words, name: w, widget: string}}
+              - {label: Headline end, name: headline_end, widget: string}
+              - {label: Intro, name: lede, widget: text}
+              - {label: Scrolling words, name: marquee, widget: list, required: false, field: {label: Word, name: w, widget: string}}
+              - label: Numbers
+                name: stats
+                widget: list
+                required: false
+                summary: "{{fields.value}} {{fields.label}}"
+                fields:
+                  - {label: Number, name: value, widget: string}
+                  - {label: Label, name: label, widget: string}
+          - label: Page titles and intros
+            name: pages
+            widget: object
+            collapsed: true
+            fields:
+              - {label: About, name: about, widget: object, fields: [{label: Title, name: title, widget: string}, {label: Intro, name: lede, widget: text}]}
+              - {label: Work, name: work, widget: object, fields: [{label: Title, name: title, widget: string}, {label: Intro, name: lede, widget: text}]}
+              - {label: Projects, name: projects, widget: object, fields: [{label: Title, name: title, widget: string}, {label: Intro, name: lede, widget: text}]}
+              - {label: Credentials, name: credentials, widget: object, fields: [{label: Title, name: title, widget: string}, {label: Intro, name: lede, widget: text}]}
+              - {label: Services, name: services, widget: object, fields: [{label: Title, name: title, widget: string}, {label: Intro, name: lede, widget: text}]}
+              - {label: Contact, name: contact, widget: object, fields: [{label: Title, name: title, widget: string}, {label: Intro, name: lede, widget: text}]}
+          - label: About text
             name: about
             widget: list
             hint: One item per paragraph.
@@ -24,12 +64,13 @@ collections:
             name: work
             widget: list
             summary: "{{fields.title}}"
-            hint: New entries go at the bottom. Drag to reorder. Use a new line in the description for a new paragraph.
+            hint: New entries go at the bottom. Drag to reorder. A new line in the description starts a new paragraph. Tick Featured to show it on the home page (up to 3).
             fields:
               - {label: Title, name: title, widget: string}
               - {label: Type of work, name: cat, widget: select, options: [Writing, Public Speaking, Research and Media, Leadership]}
               - {label: Organisation and dates, name: meta, widget: string, required: false}
               - {label: What you did, name: desc, widget: text, required: false}
+              - {label: Featured on home page, name: featured, widget: boolean, default: false, required: false}
               - {label: Photos, name: imgs, widget: list, required: false, field: {label: Photo, name: photo, widget: image, required: false}}
           - label: Projects
             name: projects
@@ -70,6 +111,7 @@ collections:
             name: services
             widget: list
             summary: "{{fields.title}}"
+            hint: The Services page and its menu link appear once you add the first service.
             fields:
               - {label: Service, name: title, widget: string}
               - {label: Description, name: desc, widget: text, required: false}
