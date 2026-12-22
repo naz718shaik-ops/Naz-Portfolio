@@ -122,3 +122,7 @@ html.js .rv.in{opacity:1;transform:none}
  .contactgrid{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}html.js .rv{opacity:1;transform:none}}
+
+.legal h2{font-family:var(--serif);font-weight:400;font-size:1.7rem;margin:2.2rem 0 .6rem;line-height:1.2}
+.legal p,.legal li{max-width:46rem}.legal ul{padding-left:1.2rem}.legal li{margin-bottom:.5rem}.legal a{color:var(--accent)}
+form .check{display:flex;gap:.6rem;align-items:flex-start;color:var(--ink);margin-top:1rem}form .check input{width:auto;margin-top:.4rem}form .check a{color:var(--accent)}

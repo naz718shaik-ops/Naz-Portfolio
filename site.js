@@ -29,7 +29,7 @@ function chrome(D){var links=[['index.html','Home','home'],['about.html','About'
  var nav=el('nav',{id:'nav','aria-label':'Primary'});links.forEach(function(l){nav.append(el('a',{class:'paw'+(l[2]===page?' on':''),href:l[0],text:l[1],'aria-current':l[2]===page?'page':null}))});
  var mb=el('button',{id:'menu',class:'iconbtn',type:'button','aria-label':'Menu','aria-expanded':'false',onclick:function(){var o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',String(o))}},'☰');
  $('hdr').append(el('div',{class:'wrap bar'},el('a',{class:'logo',href:'index.html',text:'Naziya Shaik'}),nav,el('div',{class:'tools2'},el('button',{id:'theme',class:'iconbtn',type:'button','aria-label':'Switch colour theme',onclick:toggleTheme},'◐'),mb)));
- var f=el('div',{class:'wrap fbar'},el('p',{text:D.site.footer}),el('p',{},el('a',{href:'mailto:'+D.site.email,text:'Email'}),safe(D.site.linkedin)?el('a',{href:D.site.linkedin,target:'_blank',rel:'noopener',text:'LinkedIn'}):null,safe(D.site.substack)?el('a',{href:D.site.substack,target:'_blank',rel:'noopener',text:'Substack'}):null));
+ var f=el('div',{class:'wrap fbar'},el('p',{text:D.site.footer}),el('p',{},el('a',{href:'mailto:'+D.site.email,text:'Email'}),safe(D.site.linkedin)?el('a',{href:D.site.linkedin,target:'_blank',rel:'noopener',text:'LinkedIn'}):null,safe(D.site.substack)?el('a',{href:D.site.substack,target:'_blank',rel:'noopener',text:'Substack'}):null,el('a',{href:'privacy.html',text:'Privacy'}),el('a',{href:'terms.html',text:'Terms & copyright'})));
  $('ftr').append(f);
  var h=$('hdr');function sc(){h.classList.toggle('scrolled',window.scrollY>8)}sc();window.addEventListener('scroll',sc,{passive:true})}
 
