@@ -31,6 +31,7 @@ function chrome(D){var links=[['index.html','Home','home'],['about.html','About'
  $('hdr').append(el('div',{class:'wrap bar'},el('a',{class:'logo',href:'index.html',text:'Naziya Shaik'}),nav,el('div',{class:'tools2'},el('button',{id:'theme',class:'iconbtn',type:'button','aria-label':'Switch colour theme',onclick:toggleTheme},'◐'),mb)));
  var f=el('div',{class:'wrap fbar'},el('p',{text:D.site.footer}),el('p',{},el('a',{href:'mailto:'+D.site.email,text:'Email'}),safe(D.site.linkedin)?el('a',{href:D.site.linkedin,target:'_blank',rel:'noopener',text:'LinkedIn'}):null,safe(D.site.substack)?el('a',{href:D.site.substack,target:'_blank',rel:'noopener',text:'Substack'}):null,el('a',{href:'privacy.html',text:'Privacy'}),el('a',{href:'terms.html',text:'Terms & copyright'})));
  $('ftr').append(f);
+ if(D.site.goatcounter&&/^[a-z0-9-]+$/i.test(D.site.goatcounter)&&location.hostname!=='localhost'){var g=document.createElement('script');g.async=true;g.src='https://gc.zgo.at/count.js';g.setAttribute('data-goatcounter','https://'+D.site.goatcounter+'.goatcounter.com/count');document.head.append(g)}
  var h=$('hdr');function sc(){h.classList.toggle('scrolled',window.scrollY>8)}sc();window.addEventListener('scroll',sc,{passive:true})}
 
 R.home=function(D){var H=D.home,m=$('main'),words=H.words,wi=0;
@@ -40,7 +41,7 @@ R.home=function(D){var H=D.home,m=$('main'),words=H.words,wi=0;
  var pick=list(H.hero_images).filter(Boolean).slice(0,3);if(!pick.length)pick=pool.length>=3?[pool[0],pool[Math.floor(pool.length/3)],pool[Math.floor(2*pool.length/3)]]:pool.slice(0,3);
  var col=el('div',{class:'collage','aria-hidden':'true'});pick.forEach(function(s,i){col.append(el('img',{class:'c'+(i+1),src:s,alt:'',loading:i?'lazy':'eager'}))});
  m.append(el('section',{class:'wrap hero'},el('div',{class:'rv'},el('p',{class:'eyebrow',text:H.eyebrow}),el('h1',{},H.headline_start+' ',sw,' '+H.headline_end),el('p',{class:'hint',text:'Tap the underlined words to see what else I turn.'}),el('p',{class:'lede',text:H.lede}),el('div',{class:'btns'},el('a',{class:'btn primary',href:'work.html',text:'See my work'}),el('a',{class:'btn ghost',href:'contact.html',text:'Get in touch'}))),pick.length?col:null));
- var tr=el('div',{class:'track'});[0,1].forEach(function(){list(H.marquee).forEach(function(w){tr.append(el('span',{text:w}),el('i',{text:'✦'}))})});m.append(el('div',{class:'marquee','aria-hidden':'true'},tr));
+ var tr=el('div',{class:'track'});[0,1].forEach(function(){list(H.marquee).forEach(function(w){tr.append(el('span',{text:w}),el('i',{text:'✦'}))})});m.append(el('div',{class:'wrap mqw'},el('div',{class:'marquee','aria-hidden':'true'},tr)));
  var st=list(H.stats).filter(function(s){return s&&s.value});if(st.length){var g=el('div',{class:'stats'});st.forEach(function(s){g.append(el('div',{class:'stat'},el('b',{text:s.value}),el('span',{text:s.label||''})))});m.append(sec(g))}
  var feat=list(D.work).filter(function(w){return w.featured}).slice(0,3);list(D.work).forEach(function(w){if(feat.length<3&&feat.indexOf(w)<0&&list(w.imgs).length)feat.push(w)});
  if(feat.length){var cg=el('div',{class:'cards'});feat.forEach(function(w){cg.append(card(w,w.cat,w.meta))});m.append(sec(el('div',{class:'rowhead'},el('h2',{class:'h2',text:'Selected work'}),el('a',{class:'more',href:'work.html',text:'All work →'})),cg))}
